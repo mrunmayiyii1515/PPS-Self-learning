@@ -1,10 +1,10 @@
 
-##Student Details
--Student Name: Mrunmayi Praveen Bhosale
--Roll Number / PRN: 28
--Course Name: Programming Through Problem.  Solving (PPS)
--Branch / Department:Computer Science and  Engineering [First Year]
--Academic Year: 2026-2027
+##Student Details <br>
+-Student Name: Mrunmayi Praveen Bhosale<br>
+-Roll Number / PRN: 28<br>
+-Course Name: Programming Through Problem.  Solving (PPS)<br>
+-Branch / Department:Computer Science and  Engineering [First Year]<br>
+-Academic Year: 2026-2027<br>
 
 
 <img width="1920" height="1085" alt="Screenshot_20261212_112814_Brave" src="https://github.com/user-attachments/assets/3d7658c0-c720-4b47-9fe5-bfb8c251c21f" />
